@@ -1,0 +1,7 @@
+{
+  "name": "mascota-viva",
+  "version": "0.2.0",
+  "description": "Mascota animada que muestra lo que Claude Code está haciendo: piensa, programa en su laptop, lee, se conecta o espera, con un ayudante por cada subagente.",
+  "author": { "name": "Gokiebox" },
+  "types": "./types/index.d.ts"
+}

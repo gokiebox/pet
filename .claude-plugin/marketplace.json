@@ -1,0 +1,11 @@
+{
+  "name": "gokiebox-pet",
+  "owner": { "name": "Gokiebox" },
+  "plugins": [
+    {
+      "name": "mascota-viva",
+      "source": "./",
+      "description": "Mascota animada que muestra lo que Claude Code está haciendo, con un ayudante por cada subagente."
+    }
+  ]
+}
